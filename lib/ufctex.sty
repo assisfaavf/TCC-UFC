@@ -855,7 +855,7 @@
 		\begin{SingleSpace}
 			\imprimirpreambulo\par
 		\end{SingleSpace}		
-	\end{minipage}
+	\end{minipage}\par
 %
 	\vspace{\onelineskip}
 %
@@ -875,22 +875,22 @@
 	% Membro Dois da banca pode ser o coorientador ou outro membro
 	\ifnotempty{\imprimircoorientador}{
 		\assinatura{\imprimircoorientador~\artigocoorientadorcomparenteses \\ \imprimircoorientadories}
-	}
+	}{}
 %
 	% Membro Três da banca pode ser o coorientador ou outro membro
 	\ifnotempty{\imprimirmembrodabancadois}{
 		\assinatura{\imprimirmembrodabancadois \\  \imprimirmembrodabancadoisies}
-	}
+	}{}
 %
 	% Membro Três da banca pode ser o coorientador ou outro membro
 	\ifnotempty{\imprimirmembrodabancatres}{
 		\assinatura{\imprimirmembrodabancatres \\ \imprimirmembrodabancatresies}
-	}
+	}{}
 %
 	% Membro Quatro da banca pode ser o coorientador ou outro membro
 	\ifnotempty{\imprimirmembrodabancaquatro}{
 		\assinatura{\imprimirmembrodabancaquatro \\  \imprimirmembrodabancaquatroies}
-	}	
+	}{}	
 %
 	\pagebreak
 }
